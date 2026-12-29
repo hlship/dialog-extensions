@@ -1,0 +1,22 @@
+{
+  "name": "immediate",
+  "sources": {
+    "main": ["."],
+    "debug": [
+      "../lib/ext/debug",
+      "../lib/dialog/debug"
+    ],
+    "library": [
+      "../lib/ext",
+      "../lib/dialog"
+    ]
+  },
+  "exports": [
+    {
+      "name": "Release",
+      "format": "zblorb",
+      "includeDebug": false,
+      "output": "out/release/immediate.zblorb"
+    }
+  ]
+}

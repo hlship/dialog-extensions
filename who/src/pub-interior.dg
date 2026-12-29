@@ -5,9 +5,25 @@
 (* attracts #pub-door/#windows)
 (look *)
     The pub's interior matches your every expectation. Dark wood, a well polished bar, several deep booths.
-    Despite the early hour and chill outside, the pub is empty but for the bartender endlessly
-    polishing the bar. Through a low overhang, an ancient and likely structural wooden beam, you can 
-    see a few flashing lights from the room to the north.
+    Despite the early hour and chill outside, the pub is empty 
+    (if) (player can see #bartender)
+    (then)
+    but for the Bartender endlessly
+    polishing the bar
+    (endif)
+    .
+    Behind the bar are shelves of bottles with mostly amber colored liquid in them, and
+    a number of beer taps.
+    (par)
+    Through a low overhang, an ancient and likely structural wooden beam, you can 
+    see 
+    (if) (#fruit-game is on)
+    (then)
+        a few flashing lights from the 
+    (else)
+        another, smaller
+    (endif)
+    room to the north.
 (from * go #west through #pub-door to #outside-pub)
 (from * go #north to #game-room)
 (narrate leaving * #north)
@@ -20,7 +36,7 @@
         I'm sure we'll have a little more company in here, soon enough."  You don't think he
         quite believes it, either. 
     (endif)
-(#bartender/#booths/#bar is #in *)
+(#bartender/#booths/#bar/#bottles/#taps is #in *)
 (* attracts #beam)
 
 #beam
@@ -29,7 +45,19 @@
     The beam itself, though large, is non-descript.  It's position speaks to the considerable age of the pub; the game room
     almost certainly had a different purpose, originally, and was likely not connected to the pub.
 
-    
+#bottles
+(name *) liquor bottles
+(dict *) glass
+(plural *)
+(descr *)
+    So many bottles in varying shapes and sizes.
+
+#taps
+(name *) beer taps
+(plural *)
+(descr *)
+    Each beer tap has a well worn wooden handle.
+
 #bar
 (name *) polished bar
 (supporter *)

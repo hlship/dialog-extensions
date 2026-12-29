@@ -220,10 +220,18 @@
 
 %% Queue a quip for the NPC at precendence
 %% precedences:
-%% #immediate-obligatory - reply to player's comment
-%% #postponed-obligatory - important, survives change of subject
-%% #postponed-optional - casual, cleared on change of subject
-%% #immediate-optional - casual, cleared on any player comment
+
+#immediate-obligatory %% reply to player's comment
+
+#postponed-optional %% casual, cleared on change of subject
+
+#postponed-obligatory %% important, survives change of subject
+#immediate-optional %% casual, cleared on any player comment
+
+
+
+
+
 
 %% Establish these as known object names
 

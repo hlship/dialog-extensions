@@ -1,10 +1,10 @@
+seed: 0
+engine: dgdebug
 --------------------------------------------------------------------------------
 id: 0
 label: START
 --------------------------------------------------------------------------------
-
-
-[0m[1mConference Chamber[0m
+[1mConference Chamber[0m
 A low ceilinged chamber with a scattering of heavy wooden tables, perfect for the exchange of information that can shape the course of history. Lavine is already seated at the nearest table, and Thurg hovers nearby.
 
 --------------------------------------------------------------------------------
@@ -29,13 +29,15 @@ command: happy
 
 Thurg roars in fury and begins to choke the life out of you, shouting "NO ELF-HUMAN ALLIANCE" again and again.
 
-[0m[1m     *** You have died. ***     
+[0m[1m     *** You have died. ***
 [0m
 [0m[4mWould you like to:
      UNDO the last move,
      RESTORE a saved position,
      QUIT the program,
      or RESTART from the beginning?
+[0m> 
+
 --------------------------------------------------------------------------------
 id: 1735882385346
 parent-id: 1735882385344
@@ -48,10 +50,11 @@ command: ask why
 
 Thurg roars in fury and begins to choke the life out of you, shouting "NO ELF-HUMAN ALLIANCE" again and again.
 
-[0m[1m     *** You have died. ***     
+[0m[1m     *** You have died. ***
 [0m
 [0m[4mWould you like to:
      UNDO the last move,
      RESTORE a saved position,
      QUIT the program,
      or RESTART from the beginning?
+[0m> 

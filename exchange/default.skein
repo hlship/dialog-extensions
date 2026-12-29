@@ -1,9 +1,9 @@
+seed: 0
+engine: dgdebug
 --------------------------------------------------------------------------------
 id: 0
 label: START
 --------------------------------------------------------------------------------
-
-
 Another miserable night in the London fog and rain. You have the package, and Malory is your contact... but can he be trusted?
 
 [0m[1mFoggy Alley[0m
@@ -255,13 +255,15 @@ command: give it to him
 > give it to him
 You hand the briefcase to Malory and catch a look of something--greed? relief? annoyance?--in his eyes. He disappears down the alley and is lost immediately in the fog.
 
-[0m[1m     *** The package has been delivered. Whether that's a triumph or a failure will be known soon. ***     
+[0m[1m     *** The package has been delivered. Whether that's a triumph or a failure will be known soon. ***
 [0m
 [0m[4mWould you like to:
      UNDO the last move,
      RESTORE a saved position,
      QUIT the program,
      or RESTART from the beginning?
+[0m> 
+
 --------------------------------------------------------------------------------
 id: 1736025615707
 parent-id: 1735881651539
@@ -289,4 +291,3 @@ Quips:
 Discussable quips:
   #damnable-weather (changes the subject)
     Followers: #pleasantries
-

@@ -1,9 +1,9 @@
+seed: 0
+engine: dgdebug
 --------------------------------------------------------------------------------
 id: 0
 label: START
 --------------------------------------------------------------------------------
-
-
 It is a long and riotous evening, full of unlikely stories and tall tales. But now, most of the patrons have gone away to their rooms to sleep, or have passed out before the fire. Even the two black bitch pups are curled on the hearth-stone, snuffling through tiny wet noses, and pawing the air in sleep. Now is the time to find out whether the rumors that brought you to this neighborhood are true.
 
 [0m[1mThe Inn[0m
@@ -340,9 +340,9 @@ You say hello to the a passed-out drunk.
 
 --------------------------------------------------------------------------------
 id: 1736025190760
+marker: 1
 parent-id: 1736025190759
 command: ask drunk about rumors
 --------------------------------------------------------------------------------
 > ask drunk about rumors
 "I don't know anything about that," says the a passed-out drunk.
-

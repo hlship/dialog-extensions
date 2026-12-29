@@ -1,0 +1,9 @@
+%% attic implies room
+
+(room $Attic)
+    (attic $Attic)
+
+#crawl-space
+(attic *)
+(name *) Crawl Space
+(look *)

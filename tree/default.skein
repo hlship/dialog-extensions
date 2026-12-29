@@ -1,10 +1,10 @@
+seed: 0
+engine: dgdebug
 --------------------------------------------------------------------------------
 id: 0
 label: START
 --------------------------------------------------------------------------------
-
-
-[0m[1mAltar of the Tree of Knowledge[0m
+[1mAltar of the Tree of Knowledge[0m
 You have reached the altar of the Tree of Knowlege. The tree's branches rise up, out of the deep ravine, towards the light; its roots have worked their way into the living rock, and entagle the great stone altar.
 
 --------------------------------------------------------------------------------
@@ -162,6 +162,7 @@ command: ask about animals
 > ask about animals
 [0m[4m(I only understood you as far as wanting to ask someone about something.)
 [0m
+
 --------------------------------------------------------------------------------
 id: 1736023924999
 parent-id: 1736023924998
@@ -169,4 +170,3 @@ command: topics
 --------------------------------------------------------------------------------
 > topics
 You're not talking to anyone right now.
-

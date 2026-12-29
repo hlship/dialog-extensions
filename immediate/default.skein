@@ -1,9 +1,9 @@
+seed: 0
+engine: dgdebug
 --------------------------------------------------------------------------------
 id: 0
 label: START
 --------------------------------------------------------------------------------
-
-
 Portland's a small town, so you never know quite who you are going to run into. You're old buddy Ted is waiting for the bus, and you haven't seen him in a while--long enough for him to grow some serious facial hair.
 
 [0m[1mSidewalk[0m
@@ -68,4 +68,3 @@ You have a sudden insight: "You dog, you found yourself a girlfriend, didn't you
 "Uh, yes" he replies. "Why do you ask?"
 
 You could ask to borrow Ted's razor or sing the lumberjack song.
-

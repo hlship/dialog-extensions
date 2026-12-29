@@ -2,6 +2,8 @@
 (intro)
     (try [look])
     
+#player
+
 #conference-chamber
 (room *)
 (name *) Conference Chamber
@@ -9,7 +11,7 @@
     A low ceilinged chamber with a scattering of heavy wooden tables, perfect for
     the exchange of information that can shape the course of history.
     Lavine is already seated at the nearest table, and Thurg hovers nearby.
-
+(#player is #in *)
 #thurg
 (name *) Thurg
 (male *)

@@ -23,6 +23,9 @@
     (notice #malory)
 (#player/#lamppost is #in *)
 
+#player
+(current player *)
+
 %% In this example, there's only #malory as a CP, so there's no need to
 %% do any ($ supplies $) rules.
 
