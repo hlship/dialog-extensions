@@ -1,7 +1,7 @@
 {
   "name": "whogoesthere",
   "sources": {
-    "main": ["src"],
+    "main": ["src", "src/scenes"],
     "debug": [
       "src/debug",
       "../lib/ext/debug",

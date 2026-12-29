@@ -4,7 +4,7 @@
 (tutorial suggestion *)
 (can perform * with $Who)
     ~(conversation partner $)
-    *(animate $Who)REA
+    *(animate $Who)
     (player can see $Who)
     ~(ignored by tutorial $Who)
     %% This may need some refinement

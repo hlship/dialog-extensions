@@ -10,7 +10,7 @@ Well, that was odd. You were just... someplace? And now you're... someplace else
 [0mAn interactive fiction by Howard M. Lewis Ship.
 Release 0. Serial number DEBUG.
 Dialog Interactive Debugger (dgdebug) version 1c/02. Library version 1.2.3. Debugging extension 1.2.2-dev.
-Dialog Libs 0.8 by Howard Lewis Ship
+Dialog extensions 0.8.1 by Howard Lewis Ship
 
 [0m[1mOutside The Lamp And The Egg Pub[0m
 You're on a narrow cobblestone path running north and south that threads between closely-set, squat stone houses. It's just after sunset, and in the dimness, you can make out a number of doors, all closed, and a few windows, all barricaded behind sturdy shutters.
@@ -19,7 +19,9 @@ The exception is the pub on the east side of the path; under a rather involved b
 
 The coolness following the setting sun has caused a light mist to form.
 
-[This game has a built-in tutorial mode for players new to interactive fiction; it suggests common commands that you can try. You can turn this off with tutorial off or back on with tutorial on.]
+[0m[4m[This game has a built-in tutorial mode for players new to interactive fiction; it suggests common commands that you can use to get started.
+
+You can turn this off with [0m[1m[4mtutorial off[0m[4m or back on with [0m[1m[4mtutorial on[0m[4m.][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469771
@@ -50,7 +52,7 @@ command: i
 > i
 You have a small key. You're wearing your grey trousers and your frilly jacket.
 
-[Often, there will be interesting objects nearby; you can get more information about them by examining them; try examine door (or just x door).]
+[0m[4m[Often, there will be interesting objects nearby; you can get more information about them by examining them; try [0m[1m[4mexamine door[0m[4m (or just [0m[1m[4mx door[0m[4m).][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469775
@@ -60,7 +62,7 @@ command: x door
 > x door
 The door is fashioned from heavy wood darkened by time and use, with impressive brass fittings.
 
-[You are present as part of this world too. Try look at me or l self to get an idea of who you are.]
+[0m[4m[You are present as part of this world too. Try [0m[1m[4mlook at me[0m[4m or [0m[1m[4ml self[0m[4m to get an idea of who you are.][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469776
@@ -134,11 +136,11 @@ command: drop trousers
 (first attempting to remove your grey trousers)
 That sounds somewhat unseemly.
 
-[The world consists of distinct locations you can visit. You started in Outside The Lamp And The Egg Pub, but could go east (or just east) to move to a different location.
+[0m[4m[The world consists of distinct locations you can visit. You are currently in Outside The Lamp And The Egg Pub, but could [0m[1m[4mgo east[0m[4m (or just [0m[1m[4meast[0m[4m) to move to a different location.
 
-Direction names include the eight cardinal directions (north, northeast, east, etc.) as well as up, down, in, and out.
+Direction names include the eight cardinal directions ([0m[1m[4mnorth[0m[4m, [0m[1m[4mnortheast[0m[4m, [0m[1m[4meast[0m[4m, etc.) as well as [0m[1m[4mup[0m[4m, [0m[1m[4mdown[0m[4m, [0m[1m[4min[0m[4m, and [0m[1m[4mout[0m[4m.
 
-Finally, you can abbreviate most directions: n for north, ne for northeast, and so forth.]
+Finally, you can abbreviate most directions: [0m[1m[4mn[0m[4m for [0m[1m[4mnorth[0m[4m, [0m[1m[4mne[0m[4m for [0m[1m[4mnortheast[0m[4m, and so forth.][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469783
@@ -148,7 +150,7 @@ command: take key
 > take key
 You take the small key.
 
-[We try to be[0m[4m kind[0m. If you are in doubt, try exits to list all the directions you can move. Well, except for any secret ones!]
+[0m[4m[We try to be kind; if you are in doubt, try [0m[1m[4mexits[0m[4m to list all the directions you can move. Well, except for any secret ones!][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469785
@@ -168,6 +170,7 @@ The coolness brought on with the setting sun has left the windows nearly opaque 
 
 --------------------------------------------------------------------------------
 id: 1736385469788
+marker: 1
 parent-id: 1736385469783
 command: e
 --------------------------------------------------------------------------------
@@ -181,7 +184,7 @@ Through a low overhang, an ancient and likely structural wooden beam, you can se
 
 The bartender glances up and gives you a welcoming nod before returning to his polishing efforts.
 
-[The world is not on a perfect grid; sometimes you go east, and return to where you started by going south (not west). Sometimes a direction is a one-way trip, and you have to find an entirely different route back to where you started, if that is even possible.]
+[0m[4m[The world is not on a perfect grid; sometimes you go east, and return to where you started by going south (not west). Sometimes a direction is a one-way trip, and you have to find an entirely different route back to where you started, if that is even possible.][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469790
@@ -206,7 +209,7 @@ command: x bartender
 > x bartender
 Younger than you'd think, he wears a lightly stained apron, and has rolled up the sleeves of his button-down shirt. He never seems to stop moving, even though he also seems rooted in place.
 
-[There are other characters about, such as the Bartender. We can strike up a conversation with them, with talk to bartender (or hello bartender).]
+[0m[4m[There are other characters about, such as the Bartender. We can strike up a conversation with them, with [0m[1m[4mtalk to bartender[0m[4m (or [0m[1m[4mhello bartender[0m[4m).][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469792
@@ -235,7 +238,7 @@ The pub's interior matches your every expectation. Dark wood, a well polished ba
 
 Through a low overhang, an ancient and likely structural wooden beam, you can see a few flashing lights from the room to the north.
 
-[There are other characters about, such as the Bartender. We can strike up a conversation with them, with talk to bartender (or hello bartender).]
+[0m[4m[There are other characters about, such as the Bartender. We can strike up a conversation with them, with [0m[1m[4mtalk to bartender[0m[4m (or [0m[1m[4mhello bartender[0m[4m).][0m
 
 --------------------------------------------------------------------------------
 id: 1736385469797
@@ -295,7 +298,6 @@ command: sceneinfo
 
 --------------------------------------------------------------------------------
 id: 1736571515919
-marker: 1
 parent-id: 1736385469793
 command: talk to bartender
 --------------------------------------------------------------------------------
@@ -304,11 +306,11 @@ You catch the bartender's eye, and he's eager to engage with his only customer.
 
 You could ask where everyone is.
 
-[Conversations take the form of connect series of questions or statements between you and another character in the world.
+[0m[4m[Conversations take the form of connect series of questions or statements between you and another character in the world.
 
-Here you could ask bartender where everyone is, or (because you are already talking to the Bartender) you don't have to mention their name, and can just ask where everyone is.
+Here you could [0m[1m[4mask bartender where everyone is[0m[4m, or (because you are already talking to the Bartender) you don't have to mention their name, and can just [0m[1m[4mask where everyone is[0m[4m.
 
-In fact, you can just type some or all of the words in the suggested topic, everyone, and the game will figure out that it's part of the ongoing conversation.]
+In fact, you can just type some or all of the words in the suggested topic, [0m[1m[4meveryone[0m[4m, and the game will figure out that it's part of the ongoing conversation.][0m
 
 --------------------------------------------------------------------------------
 id: 1736571515920
@@ -320,7 +322,7 @@ command: where
 
 "Right you are sir!" he says, with just a note of agitation. "Been like this for too long, I say. But it's not like folks are going to go all dry, is it?" He thinks for a moment. "Things will pick up, soon enough; they have to."
 
-[After each exchange, you are provided with a list of other things you might say to continue the conversation (if there are any). There may also be further topics you can discuss, however, that are not suggested for puzzle or narrative reasons.]
+[0m[4m[After each exchange, you are provided with a list of other things you might say to continue the conversation (if there are any). There may also be further topics you can discuss, however, that are not suggested for puzzle or narrative reasons.][0m
 
 --------------------------------------------------------------------------------
 id: 1736577052091
@@ -357,7 +359,7 @@ A cacacaphony of bells, chimes, and buzzers surge from the strange little machin
 
 You could ask where everyone is, say that the machine is quite noisy, or say no need to shout.
 
-[Some objects, such as the billiards table, are big enough for you to stand on. Try climb table.]
+[0m[4m[Some objects, such as the billiards table, are big enough for you to stand on. Try [0m[1m[4mclimb table[0m[4m.][0m
 
 --------------------------------------------------------------------------------
 id: 1736659403440
@@ -572,6 +574,11 @@ command: dimensions
 "I'm sure it is, chap" you reply, "but playing in a merely two dimensional field just doesn't hold my interest."
 
 The bartender looks disappointed and confused.
+[0m[36mconv: queue #offer-pint for #bartender as #postponed-obligatory
+[0m
+The Bartender cranes his head awkwardly to find you in the game room.
+[0m[36mconv: #bartender queue is now []
+[0m"So," begins the bartender, "interested in a pint? We don't have much for food, but I could put together a bit of bangers and mash for you.""
 [0m[36mconv: #bartender discussable quips [#where-everyone-is]
 [0m
 A cacacaphony of bells, chimes, and buzzers surge from the strange little machine.
@@ -646,11 +653,11 @@ You catch the bartender's eye, and he's eager to engage with his only customer.
 
 You could ask where everyone is.
 
-[Conversations take the form of connect series of questions or statements between you and another character in the world.
+[0m[4m[Conversations take the form of connect series of questions or statements between you and another character in the world.
 
-Here you could ask bartender where everyone is, or (because you are already talking to the Bartender) you don't have to mention their name, and can just ask where everyone is.
+Here you could [0m[1m[4mask bartender where everyone is[0m[4m, or (because you are already talking to the Bartender) you don't have to mention their name, and can just [0m[1m[4mask where everyone is[0m[4m.
 
-In fact, you can just type some or all of the words in the suggested topic, everyone, and the game will figure out that it's part of the ongoing conversation.]
+In fact, you can just type some or all of the words in the suggested topic, [0m[1m[4meveryone[0m[4m, and the game will figure out that it's part of the ongoing conversation.][0m
 
 --------------------------------------------------------------------------------
 id: 1736727647600
@@ -664,7 +671,7 @@ His face reveals a mixture of annoyance and relief.
 
 The little machine plays a short cascade of notes, desperately trying to get your attention.
 
-[After each exchange, you are provided with a list of other things you might say to continue the conversation (if there are any). There may also be further topics you can discuss, however, that are not suggested for puzzle or narrative reasons.]
+[0m[4m[After each exchange, you are provided with a list of other things you might say to continue the conversation (if there are any). There may also be further topics you can discuss, however, that are not suggested for puzzle or narrative reasons.][0m
 
 --------------------------------------------------------------------------------
 id: 1736727647601
@@ -678,7 +685,7 @@ His face reveals a mixture of annoyance and relief.
 
 The gambling machine plays a triumpant fanfare, all buzzy electronic trumpets, then makes a sound like a bucketful of coins spilling into its tray.
 
-[After each exchange, you are provided with a list of other things you might say to continue the conversation (if there are any). There may also be further topics you can discuss, however, that are not suggested for puzzle or narrative reasons.]
+[0m[4m[After each exchange, you are provided with a list of other things you might say to continue the conversation (if there are any). There may also be further topics you can discuss, however, that are not suggested for puzzle or narrative reasons.][0m
 
 --------------------------------------------------------------------------------
 id: 1736727647602
@@ -772,7 +779,7 @@ A cacacaphony of bells, chimes, and buzzers surge from the strange little machin
 
 You could say that the machine is quite noisy or say no need to shout.
 
-[Some objects, such as the billiards table, are big enough for you to stand on. Try climb table.]
+[0m[4m[Some objects, such as the billiards table, are big enough for you to stand on. Try [0m[1m[4mclimb table[0m[4m.][0m
 
 --------------------------------------------------------------------------------
 id: 1736727647610
