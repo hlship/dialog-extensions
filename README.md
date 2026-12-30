@@ -15,8 +15,22 @@ especially earlier versions, of Dialog and its standard library.
 
 # Distribution
 
-Simply copy the `lib/ext` folder into your repository.  Add `lib/ext` to your :library sources, 
-and `lib/ext/debug` to your :debug sources.
+Simply copy the `lib/ext` folder into your repository, then edit your `dialog.json` to add `lib/ext` to your "library" sources, and `lib/ext/debug` to your "debug" sources.
+
+Example:
+
+```
+  "sources" : {
+    "main": [
+      "src"
+    ],
+    "debug" : [ "lib/ext/debug",
+                "lib/dialog/debug" ],
+    "library" : [ "lib/ext", 
+                   "lib/dialog" ]
+  },
+```
+
 
 Note that each individual library has a `%% dependencies:` comment at the top; if you choose to use just
 a subset of the libraries in this repository, reference the comment as a guide to what other libraries you must
