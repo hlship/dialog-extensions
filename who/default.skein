@@ -68,9 +68,9 @@ The door is fashioned from heavy wood darkened by time and use, with impressive 
 id: 1736385469776
 label: shows enabled tutorial status
 parent-id: 1736385469775
-command: tutorialinfo
+command: debug tutorial
 --------------------------------------------------------------------------------
-> tutorialinfo
+> debug tutorial
 Tutorial mode (enabled) suggestions:
 #inventory (suggested, performed)
 #examine-something (suggested, performed)
@@ -89,9 +89,9 @@ Tutorial mode (enabled) suggestions:
 id: 1736385469777
 label: shows disabled tutorial status
 parent-id: 1736385469771
-command: tutorialinfo
+command: debug tutorial
 --------------------------------------------------------------------------------
-> tutorialinfo
+> debug tutorial
 Tutorial mode (disabled) suggestions:
 #inventory
 #examine-something

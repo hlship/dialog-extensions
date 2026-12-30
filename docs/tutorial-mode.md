@@ -242,14 +242,14 @@ For example:
 The #drop suggestion will not be considered until after the player has performed an inventory.
 
 
-## tutorialinfo command
+## debug tutorial command
 
-The library `lib/ext/debug/tutorial-mode-debug.dg` adds a `tutorialinfo` command.
+The library `lib/ext/debug/tutorial-mode-debug.dg` adds a `debug tutorial` command.
 
 The command prints out whether tutorial mode is enabled or disabled, and the state of each suggestion.
 
 ```
-> tutorialinfo
+> debug tutorial
 Tutorial mode (enabled) suggestions:
 #inventory (suggested, performed)
 #examine-something (suggested, performed)

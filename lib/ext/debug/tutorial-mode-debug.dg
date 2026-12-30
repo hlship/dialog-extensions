@@ -1,8 +1,8 @@
 %% dependencies: lib/ext/debug/annotations.dg, lib/ext/tutorial-mode
 
-(understand command [tutorialinfo])
+(understand command [debug tutorial])
 
-(perform [tutorialinfo])
+(perform [debug tutorial])
     Tutorial mode \(
     (if) (tutorial mode enabled) (then) enabled (else) disabled (endif)
         \)
