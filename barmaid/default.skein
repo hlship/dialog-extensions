@@ -196,9 +196,9 @@ Discussable quips:
 --------------------------------------------------------------------------------
 id: 1736025190749
 parent-id: 1736025190748
-command: roominfo
+command: debug room
 --------------------------------------------------------------------------------
-> roominfo
+> debug room
 #inn
     #player #in
     #barmaid #in (animate, female)

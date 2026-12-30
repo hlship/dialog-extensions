@@ -274,9 +274,9 @@ Through a low overhang, an ancient and likely structural wooden beam, you can se
 --------------------------------------------------------------------------------
 id: 1736568390392
 parent-id: 1736385469786
-command: roominfo
+command: debug room
 --------------------------------------------------------------------------------
-> roominfo
+> debug room
 #outside-pub
     #pub-door #in (door, attracted)
     #mist #in (attracted)

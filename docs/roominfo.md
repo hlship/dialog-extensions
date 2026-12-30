@@ -1,12 +1,12 @@
-## roominfo command
+## debug room command
 
-This `lib/ext/debug/roominfo.dg` library provides a `roominfo` 
+This `lib/ext/debug/roominfo.dg` library provides a `debug room` 
 command that prints useful information about the current room and all the objects within it.
 
-For example, `roominfo` near the start of [Sand-dancer](https://github.com/exthip/sanddancer-dialog) yields:
+For example, `debug room` near the start of [Sand-dancer](https://github.com/exthip/sanddancer-dialog) yields:
 
 ```
-> roominfo
+> debug room
 #middle-of-nowhere (around the tower, in range of headlights, inherently dark)
     #tire-tracks #in
     #tower #in

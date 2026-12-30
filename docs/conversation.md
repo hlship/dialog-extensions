@@ -588,7 +588,7 @@ The `lib/ext/debug/tc-debug.dg` library provides three commands:
 
 ### debug conversation
 
-`debug conversation` command that prints information about the NPC, current quip, and related quips.
+THe `debug conversation` command prints information about the NPC, current quip, and related quips.
 It may be abbreviated as `debug conv`.
 
 For example, after `ask barmaid about rumors`, you would see:

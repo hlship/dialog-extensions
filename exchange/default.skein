@@ -267,9 +267,9 @@ You hand the briefcase to Malory and catch a look of something--greed? relief? a
 --------------------------------------------------------------------------------
 id: 1736025615707
 parent-id: 1735881651539
-command: roominfo
+command: debug room
 --------------------------------------------------------------------------------
-> roominfo
+> debug room
 #foggy-alley (inherently dark)
     #player #in
         #package #heldby (item)

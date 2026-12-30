@@ -3,9 +3,9 @@
 %% Like @tree, but rooted in current room, and shows relations and other details
 %% about the room and items.
 
-(understand command [roominfo])
+(understand command [debug room])
 
-(perform [roominfo])
+(perform [debug room])
     (room info)
 
 (room info)
