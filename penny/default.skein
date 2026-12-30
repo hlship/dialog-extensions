@@ -20,9 +20,9 @@ A dented and dusty metal table. Someone has left a shiny penny on the table. Odd
 --------------------------------------------------------------------------------
 id: 1736104077956
 parent-id: 1736104077955
-command: sceneinfo
+command: debug scene
 --------------------------------------------------------------------------------
-> sceneinfo
+> debug scene
 #penny-dropped (recurring)
 #the-beat
 
@@ -58,9 +58,9 @@ You see a shiny penny here.
 --------------------------------------------------------------------------------
 id: 1736104077960
 parent-id: 1736104077959
-command: sceneinfo
+command: debug scene
 --------------------------------------------------------------------------------
-> sceneinfo
+> debug scene
 #penny-dropped (recurring, has started, in progress for 1)
 #the-beat
 
@@ -96,9 +96,9 @@ The metronome's pendulum swings to one extreme and there's an audible click.
 --------------------------------------------------------------------------------
 id: 1736104077964
 parent-id: 1736104077963
-command: sceneinfo
+command: debug scene
 --------------------------------------------------------------------------------
-> sceneinfo
+> debug scene
 #penny-dropped (recurring, has started, in progress for 4)
 #the-beat (has started, in progress for 1)
 
@@ -128,9 +128,9 @@ The metronome's pendulum swings to one extreme and there's an audible click.
 --------------------------------------------------------------------------------
 id: 1736104077967
 parent-id: 1736104077966
-command: sceneinfo
+command: debug scene
 --------------------------------------------------------------------------------
-> sceneinfo
+> debug scene
 #penny-dropped (recurring, has started, has completed)
 #the-beat (has started, in progress for 3)
 

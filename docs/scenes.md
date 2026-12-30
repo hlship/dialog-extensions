@@ -215,11 +215,11 @@ can be checked inside `(start $)`.  However, those can be as simple as a propert
 
 # Debugging Scenes
 
-The `lib/ext/debug/sceneinfo.dg` library adds 
-the `sceneinfo` debugging command, which prints the state of all scenes:
+The `lib/ext/debug/debug scene.dg` library adds 
+the `debug scene` command, which prints the state of all scenes:
 
 ```
-> sceneinfo
+> debug scene
 #penny-dropped (recurring, has started, has completed)
 #the-beat (has started, in progress for 2)
 

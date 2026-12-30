@@ -290,9 +290,9 @@ command: debug room
 --------------------------------------------------------------------------------
 id: 1736571515914
 parent-id: 1736385469797
-command: sceneinfo
+command: debug scene
 --------------------------------------------------------------------------------
-> sceneinfo
+> debug scene
 #dinner-time
 #entering-the-pub (recurring, has started, has completed)
 

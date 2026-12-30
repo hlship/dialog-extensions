@@ -1,8 +1,8 @@
 %% dependencies: lib/ext/debug/annotations.dg
 
-(understand command [sceneinfo])
+(understand command [debug scene])
 
-(perform [sceneinfo])
+(perform [debug scene])
     (exhaust) {
         *(scene $Scene)
         $Scene
