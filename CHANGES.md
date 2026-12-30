@@ -3,7 +3,9 @@
 * Update for Dialog 1c/01 and standard library 1.2.2
 * Renamed repository to `dialog-extensions`
 * Renamed command `convinfo` to `debug conv/conversation`
-* Renamed command 'roominfo` to `debug room`
+* Renamed command `roominfo` to `debug room`
+* Renamed command `tutorialinfo` to `debug tutorial`
+* Renamed command `sceneinfo` to `debug scene`
 
  
  # 0.8 -- 30 Apr 2026
