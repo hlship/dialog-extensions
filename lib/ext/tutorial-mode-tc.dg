@@ -34,7 +34,7 @@
     (collect words)
         (name $Quip)
     (into $QuipWords)
-    Conversations take the form of connect series of questions or statements between you
+    Conversations take the form of a connected series of questions or statements between you
     and another character in the world.
     
     (par)
