@@ -279,9 +279,9 @@ command: roominfo
 --------------------------------------------------------------------------------
 id: 1736025615708
 parent-id: 1736025615707
-command: convinfo
+command: debug conv
 --------------------------------------------------------------------------------
-> convinfo
+> debug conv
 Conversation partner: #malory -- Agent Malory
 Quips:
   Current: #pass-phrase

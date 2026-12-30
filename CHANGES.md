@@ -1,10 +1,13 @@
- # 0.8.1 -- UNRELEASED
+ # 0.9.0 -- UNRELEASED
 
 * Update for Dialog 1c/01 and standard library 1.2.2
+* Renamed repository to `dialog-extensions`
+* Renamed command 'convinfo' to 'debug conv/conversation'
+
  
  # 0.8 -- 30 Apr 2026
 
-* Renamed repository to 'dialog-libs' since its not just about threaded conversation anymore
+* Renamed repository to `dialog-libs` since its not just about threaded conversation anymore
 * Split out debug code into several smaller libraries
 * Added the scenes library
 * Added the tutorial-mode library

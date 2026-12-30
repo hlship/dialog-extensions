@@ -56,9 +56,9 @@ You could ask about primates or ask about fish.
 --------------------------------------------------------------------------------
 id: 1736023924991
 parent-id: 1736023924990
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #tree -- the tree of knowledge
 Quips:
   Current: #mammal
@@ -127,9 +127,9 @@ You could ask about invertebrates, ask about fish, ask about metals, or ask abou
 --------------------------------------------------------------------------------
 id: 1736023924996
 parent-id: 1736023924995
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #tree -- the tree of knowledge
 Quips:
   Current: #vegetable

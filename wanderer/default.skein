@@ -92,9 +92,9 @@ And he extends for view an old-fashioned locket: painted on an ivory rectangle a
 --------------------------------------------------------------------------------
 id: 1736024132530
 parent-id: 1736024132529
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #wanderer -- the Wanderer
 Quips:
   Current: #see-miniature

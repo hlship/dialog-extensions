@@ -4,9 +4,10 @@
 %% Debugging tools for Threaded Conversation
 %%
 
-(understand command [convinfo])
+(grammar [debug conv/conversation] for [debug conversation])
+(command [debug conversation])
 
-(perform [convinfo])
+(perform [debug conversation])
     (just) (conversation status)
 
 (conversation status)

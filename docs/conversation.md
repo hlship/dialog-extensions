@@ -582,18 +582,19 @@ The link will discuss the identified quip.
 
 The `lib/ext/debug/tc-debug.dg` library provides three commands:
 
-* `convinfo` - print current state of conversation
+* `debug conversation` - print current state of conversation
 * `conversation debug on`
 * `conversation debug off`
 
-### convinfo
+### debug conversation
 
-`convinfo` command that prints information about the NPC, current quip, and related quips.
+`debug conversation` command that prints information about the NPC, current quip, and related quips.
+It may be abbreviated as `debug conv`.
 
 For example, after `ask barmaid about rumors`, you would see:
 
 ```
-> convinfo
+> debug conversation
 Conversation partner: #barmaid -- the Bar Maid
 Quips:
   Current: #whether-rumors-tell-truly
@@ -621,7 +622,7 @@ When the conversation partner has queued quips, those are also identified.
 ### conversation debug on/off
 
 When conversation debugging is enabled, additional debug logging (via `(log)`) occurs to provide even
-more information than `convinfo`.  The logged data primarily announces when quips are queued
+more information than `debug conversation`.  The logged data primarily announces when quips are queued
 for an NPC, and what the full set of discussable quips (not merely the selected ones) are:
 
 ```

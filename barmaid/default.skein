@@ -179,9 +179,9 @@ You could ask whether the rumors tell truly or ask where she comes from.
 --------------------------------------------------------------------------------
 id: 1736025190748
 parent-id: 1735881156081
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #barmaid -- the Bar Maid
 Quips:
   Current: #where-garrick-lives
@@ -208,9 +208,9 @@ command: roominfo
 --------------------------------------------------------------------------------
 id: 1736025190750
 parent-id: 0
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 No conversation partner.
 
 --------------------------------------------------------------------------------
@@ -226,9 +226,9 @@ You could ask whether the rumors tell truly or ask where she comes from.
 --------------------------------------------------------------------------------
 id: 1736025190752
 parent-id: 1736025190751
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #barmaid -- the Bar Maid
 Quips:
   Current: none
@@ -255,9 +255,9 @@ You could ask whether the rumors tell truly.
 --------------------------------------------------------------------------------
 id: 1736025190754
 parent-id: 1736025190753
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #barmaid -- the Bar Maid
 Quips:
   Current: #where-barmaid-comes-from
@@ -283,9 +283,9 @@ You could ask where Garrick lives or ask whether she's heard the stories.
 --------------------------------------------------------------------------------
 id: 1736025190756
 parent-id: 1736025190755
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #barmaid -- the Bar Maid
 Quips:
   Current: #whether-rumors-tell-truly
@@ -315,9 +315,9 @@ You could ask where Garrick lives.
 --------------------------------------------------------------------------------
 id: 1736025190758
 parent-id: 1736025190757
-command: convinfo
+command: debug conversation
 --------------------------------------------------------------------------------
-> convinfo
+> debug conversation
 Conversation partner: #barmaid -- the Bar Maid
 Quips:
   Current: #heard-the-stories
