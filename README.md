@@ -36,6 +36,11 @@ Note that each individual library has a `%% dependencies:` comment at the top; i
 a subset of the libraries in this repository, reference the comment as a guide to what other libraries you must
 include.
 
+# AI Statement
+
+A limited amount of AI has been employed in this project, primarily for purely mechanical operations, and some debugging 
+assistance when upgrading dependencies.
+
 # License
 
 (c) 2019-present Howard M. Lewis Ship
