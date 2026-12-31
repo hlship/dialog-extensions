@@ -21,4 +21,23 @@
            (fs/create-dirs "lib/dialog/debug")
            (fs/copy "../dialog/stdlib.dg" "lib/dialog" {:replace true})
            (fs/copy "../dialog/stddebug.dg" "lib/dialog/debug" {:replace true})
-           (println "synced"))}}}
+           (println "synced"))}
+  package
+  {:doc "Package the distribution as out/dialog-extensions-<tag>.zip (e.g. bb package v0.9.0)"
+   :requires ([babashka.fs :as fs])
+   :task (let [[tag] *command-line-args*]
+           (when-not tag
+             (binding [*out* *err*]
+               (println "Usage: bb package <tag>"))
+             (System/exit 1))
+           (let [out-dir (fs/file "out")
+                 zip-file (fs/file out-dir (str "dialog-extensions-" tag ".zip"))]
+             (fs/delete-tree out-dir)
+             (fs/create-dirs out-dir)
+             (println "Writing:" (str zip-file) "...")
+             (fs/zip zip-file
+                     ["LICENSE"
+                      "README.md"
+                      "CHANGES.md"
+                      "lib/ext"
+                      "docs"])))}}}
