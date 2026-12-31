@@ -1,4 +1,4 @@
- # [0.9.0](https://github.com/hlship/dialog-extensions/milestone/2?closed=1) -- 31 Dec 2026
+# [0.9.0](https://github.com/hlship/dialog-extensions/milestone/2?closed=1) -- 31 Dec 2026
 
 * Update for Dialog 1c/01 and standard library 1.2.2
 * Renamed repository to `dialog-extensions`
